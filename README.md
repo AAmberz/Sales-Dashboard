@@ -2,7 +2,7 @@
 
 [Monthly results](monthly.csv) · [Power BI workbook](first_Madhav%20Store%20Ecommerce%20Data.pbix)
 
-Use these figures to check an unfiltered Power BI report for 2018 against the two CSV exports. They were calculated from the source data. The workbook measures have not been independently inspected.
+The order and sales data came from a YouTube tutorial that used AI-generated examples. The figures below come from the two CSV files. Use them to check the 2018 totals in Power BI with all filters cleared. The workbook’s measures haven’t been verified.
 
 | Metric | 2018 total |
 | --- | ---: |
